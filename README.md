@@ -1,3 +1,11 @@
+# Live
+Designed & developed by [Raj Kandane](https://github.com/RajKandane).
+
+A customizable WebGL particle flower garden
+
+[Live website](https://rajkandane.github.io/bloom-atelier/)
+
+
 # Bloom Atelier
 Every bloom tells a story. A botanical bouquet editor by Raj Kandane.
 
